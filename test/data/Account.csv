@@ -1,0 +1,6 @@
+amount;currencyName;rate;bankName;accountId
+1000;SEK;0.15;SweBank;Alice
+2000;SEK;0.15;SweBank;Bob
+1500;DKK;0.20;DanskeBank;John
+3000;EUR;1.50;EuroBank;Maria
+500;SEK;0.15;Nordea;David
